@@ -1,0 +1,14 @@
+# Search engines and AI search tools are welcome.
+# To opt out of AI *training* only, uncomment the lines below.
+# This does not remove you from ChatGPT, Claude or Perplexity search answers.
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://guides.outcurve.ai/sitemap.xml
